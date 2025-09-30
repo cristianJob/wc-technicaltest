@@ -8,6 +8,10 @@ export class UserAdapter {
       name: user.name,
       publicRepos: user.public_repos,
       htmlUrl: user.html_url,
+      followers: user.followers,
+      totalStars: user.totalStars,
+      followersToReposRatio: user.followersToReposRatio,
+      lastPushDaysAgo: user.lastPushDaysAgo
     };
   }
 }

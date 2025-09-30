@@ -4,6 +4,10 @@ export interface GithubUserApi {
   name: string | null;
   public_repos: number;
   html_url: string;
+  followers: number;
+  totalStars: number;
+  followersToReposRatio: number;
+  lastPushDaysAgo: number;
 }
 
 export interface User {
@@ -12,4 +16,8 @@ export interface User {
   name: string | null;
   publicRepos: number;
   htmlUrl: string;
+  followers: number;
+  totalStars: number;
+  followersToReposRatio: number;
+  lastPushDaysAgo: number;
 }

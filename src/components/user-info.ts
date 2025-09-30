@@ -69,6 +69,10 @@ export class UserInfo extends HTMLElement {
         ${this.user.name ? `<span class="name">${this.user.name}</span>` : ''}
         ${this.user.bio ? `<div class="bio">${this.user.bio}</div>` : ''}
         ${this.user.publicRepos ? `<span class="repos">Repos: ${this.user.publicRepos}</span>` : ''}
+        ${this.user.followers ? `<span class="repos">Seguidores: ${this.user.followers}</span>` : ''}
+        ${this.user.totalStars ? `<span class="repos">Valoración: ${this.user.totalStars}</span>` : ''}
+        ${this.user.followersToReposRatio ? `<span class="repos">Seguidores por repo: ${this.user.followersToReposRatio}</span>` : ''}
+        ${this.user.lastPushDaysAgo ? `<span class="repos">Último Push: hace ${this.user.lastPushDaysAgo} días</span>` : ''}
       </div>
     `;
   }
